@@ -1,0 +1,15 @@
+name = "renewping-cron"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+# Runs daily at 08:00 UTC (1:00 PM Pakistan Time)
+crons = ["0 8 * * *"]
+
+[vars]
+# Replace with your live Cloudflare Pages URL:
+APP_URL = "https://your-renewping-site.pages.dev"
+
+# Add CRON_SECRET as a secret in Cloudflare Worker Settings -> Variables and Secrets:
+# Name: CRON_SECRET
+# Value: (same secret string added inside your Cloudflare Pages project)

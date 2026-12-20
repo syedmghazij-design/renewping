@@ -1,0 +1,21 @@
+name = "renewping"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+
+# Attach your Cloudflare D1 database after creating it:
+# npx wrangler d1 create renewping-db
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "renewping-db"
+# database_id = "YOUR_D1_DATABASE_ID"
+
+# Optional: Attach Cloudflare R2 bucket for PDF/image uploads (10 GB free/mo):
+# npx wrangler r2 bucket create renewping-files
+# [[r2_buckets]]
+# binding = "FILES"
+# bucket_name = "renewping-files"
+
+# Optional secrets (set via Cloudflare Dashboard or wrangler pages secret put):
+# RESEND_API_KEY   -> Free email alerts (3,000 emails/mo)
+# FROM_EMAIL       -> e.g. "alerts@yourdomain.com"
+# CRON_SECRET      -> Secret string to protect /api/cron/reminders
